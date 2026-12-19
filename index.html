@@ -1,10 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Política de privacidad de Finanzas Premium.">
+  <meta name="description" content="Cómo guarda Finanzas Premium tus datos en Mac, iPhone, iPad y Android, qué ocurre al importar capturas y cómo gestionar o borrar tus registros y copias.">
+  <link rel="canonical" href="https://lethetimeflow-droid.github.io/finanzas-premium-privacidad/">
   <title>Política de privacidad | Finanzas Premium</title>
   <style>
     * { box-sizing: border-box; }
@@ -35,8 +35,13 @@
       border: 1px solid #293449;
       border-radius: 12px;
     }
-    h2 { font-size: 19px; color: #9dc5ff; }
-    a { overflow-wrap: anywhere; color: #9dc5ff; }
+    h2 { font-size: 19px; color: #9dc5ff; margin-top: 0; }
+    section > :last-child { margin-bottom: 0; }
+    ul { padding-left: 1.3em; }
+    li + li { margin-top: 0.7em; }
+    a { overflow-wrap: anywhere; color: #9dc5ff; text-underline-offset: 0.18em; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    nav { display: flex; flex-wrap: wrap; gap: 8px 18px; }
     .date { color: #aab8ca; font-size: 14px; }
     footer {
       text-align: center;
@@ -44,6 +49,11 @@
       color: #9ba8ba;
       border-top: 1px solid #293449;
       font-size: 13px;
+    }
+    @media (max-width: 480px) {
+      header { padding: 30px 16px; }
+      main { margin: 22px auto; padding: 0 14px 24px; }
+      section { padding: 18px; }
     }
   </style>
 </head>
@@ -53,44 +63,63 @@
   <p>Política de privacidad</p>
 </header>
 <main>
-  <p class="date">Actualizada el 16 de diciembre de 2026 · Mac, iPhone, iPad y Android</p>
-  <section>
-    <h2>Quién trata tus datos</h2>
-    <p>Esta política se aplica a la aplicación Finanzas Premium para macOS, iOS, iPadOS y Android, incluida la versión 1.2 para Android. Las funciones disponibles dependen de la versión instalada.</p>
-    <p>El desarrollador independiente de Finanzas Premium atiende las consultas de privacidad en <a href="mailto:finanzaspremium.soporte@gmail.com">finanzaspremium.soporte@gmail.com</a>.</p>
+  <p class="date">Actualizada el <time datetime="2026-12-19">19 de diciembre de 2026</time> · Mac, iPhone, iPad y Android</p>
+  <nav aria-label="Consultas frecuentes">
+    <a href="#capturas">Capturas</a>
+    <a href="#copias">Copias</a>
+    <a href="#borrado">Borrar registros</a>
+    <a href="#web">Cookies de la web</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <section id="aplicacion">
+    <h2>Qué datos utiliza la aplicación</h2>
+    <p><strong>Tus registros financieros se guardan en tu dispositivo.</strong> Puedes usar Finanzas Premium sin crear una cuenta ni facilitar claves bancarias. La aplicación no envía tus registros al desarrollador ni los sincroniza automáticamente entre dispositivos. No incorpora publicidad ni seguimiento publicitario.</p>
+    <p>La aplicación utiliza los saldos, inversiones, deudas, fechas, importes, conceptos y categorías que introduces o importas para organizar tu patrimonio, calcular rendimientos y preparar presupuestos e informes. Algunas versiones también ofrecen simulaciones. El desarrollador no vende tus registros ni los comparte con anunciantes.</p>
+    <p>Esta política incluye las versiones anteriores. Las funciones dependen de la versión y del dispositivo. Puedes dirigir tus consultas de privacidad al desarrollador independiente de Finanzas Premium en <a href="mailto:finanzaspremium.soporte@gmail.com">finanzaspremium.soporte@gmail.com</a>.</p>
   </section>
-  <section>
-    <h2>Qué información utiliza la aplicación</h2>
-    <p>Finanzas Premium utiliza los datos que introduces o importas para mostrar tu patrimonio, organizar ingresos, gastos, deudas y presupuestos, calcular rendimientos y generar informes y simulaciones. Estos datos pueden incluir saldos, inversiones, fechas, importes, conceptos y categorías.</p>
-    <p>Los registros se guardan en tu dispositivo. Puedes utilizar la aplicación sin crear una cuenta ni facilitar claves bancarias. El desarrollador no recibe tus registros financieros, no los vende y no los comparte con anunciantes. La aplicación no incorpora publicidad ni herramientas de seguimiento publicitario.</p>
+  <section id="almacenamiento">
+    <h2>Almacenamiento y acceso</h2>
+    <ul>
+      <li><strong>iPhone y iPad (versión 1.2).</strong> La aplicación guarda los registros en un archivo JSON con la protección de archivos del sistema. Puedes activar el bloqueo con Face ID, Touch ID o el código del dispositivo.</li>
+      <li><strong>Mac (versiones 1.2.0 y 1.0.0).</strong> La aplicación guarda los registros en una base de datos local SQLite sin añadir cifrado propio.</li>
+      <li><strong>Android (versión 1.2).</strong> Los registros se guardan en un archivo privado sin cifrado adicional de la aplicación. Puedes activar el bloqueo con biometría o con la credencial del dispositivo.</li>
+    </ul>
+    <p>Con el bloqueo opcional, el sistema comprueba tu identidad. La aplicación recibe el resultado sin acceder a tu huella, tu patrón facial ni tu código. El bloqueo controla el acceso a la aplicación. Protege también tu dispositivo y las copias que guardes fuera de ella.</p>
+    <p>En la versión 1.2 para iPhone y iPad y la 1.2.0 para Mac, la configuración de idioma del sistema puede servir para sugerir un país al empezar. La aplicación guarda el país y la moneda que eliges junto con tus registros para mostrar los importes. No necesita tu ubicación para hacerlo.</p>
   </section>
-  <section>
-    <h2>Capturas y reconocimiento de texto (OCR)</h2>
-    <p>En las versiones con esta función, puedes seleccionar o compartir con la aplicación imágenes de movimientos bancarios. La aplicación lee el texto en el dispositivo para proponer movimientos que puedes revisar antes de importarlos. Las imágenes y el texto reconocido no se envían al desarrollador ni a servicios externos de reconocimiento.</p>
-    <p>El texto puede incluir nombres, comercios o números de cuenta visibles en la imagen. Recorta los datos innecesarios antes de importar y comprueba los importes y fechas. En iPhone y iPad, los resultados compartidos pueden quedar guardados localmente mientras están pendientes de revisión. Los movimientos que importes se conservan con tus demás registros.</p>
-    <p>La aplicación no borra el original de Fotos o Archivos. Si quieres eliminarlo, hazlo también en la ubicación de origen.</p>
+  <section id="capturas">
+    <h2>Capturas y reconocimiento de texto</h2>
+    <p>Si eliges imágenes o las compartes con la aplicación, el reconocimiento de texto (OCR) se realiza en el dispositivo. La aplicación no envía las imágenes ni el texto al desarrollador o a un servicio externo de reconocimiento. Recorta los nombres, números de cuenta y otros datos innecesarios antes de compartir una captura.</p>
+    <p>En la versión 1.2 para iPhone y iPad y la 1.2.0 para Mac puedes revisar las filas antes de importarlas. Solo se incorporan a tus registros los movimientos que marcas y confirmas. Pueden incluir el saldo leído en cada fila, que ayuda a detectar posibles duplicados. Las imágenes originales permanecen en Fotos o en su carpeta de origen.</p>
+    <p>Si usas <strong>Compartir</strong> en la versión 1.2 para iPhone o iPad, la extensión guarda temporalmente el texto completo reconocido, su posición en la imagen, la fiabilidad de la lectura y la hora en un espacio local compartido con la aplicación. El lote puede contener información de filas que nunca importes.</p>
+    <p>Para eliminarlo sin importar, abre <strong>Movimientos → Compartidas</strong> y pulsa <strong>Descartar</strong>. La aplicación también intenta eliminar el lote al importarlo. Al abrir <strong>Compartidas</strong>, intenta borrar los lotes de 24 horas o más. Si no abres esa sección, el texto puede permanecer en el dispositivo más tiempo.</p>
   </section>
-  <section>
-    <h2>Acceso y seguridad</h2>
-    <p>La aplicación utiliza las funciones del sistema para abrir los archivos que eliges y guardar tus exportaciones. En Android 1.2, si activas el bloqueo opcional, el sistema comprueba tu identidad mediante biometría o la credencial del dispositivo. La aplicación recibe el resultado de la comprobación y no obtiene tu huella, tu patrón facial ni tu código.</p>
-    <p>El bloqueo de acceso y el cifrado son medidas distintas. En Mac 1.0.0 la aplicación no añade cifrado propio a la base de datos SQLite. En Android 1.2 guarda los registros en un archivo privado sin cifrado adicional de la aplicación. Protege tu dispositivo con un código de acceso y mantén el sistema actualizado.</p>
+  <section id="copias">
+    <h2>Copias, informes y restauración</h2>
+    <p>Las copias JSON incluyen tus registros financieros y, cuando corresponda, el país y la moneda. Los informes PDF y Excel pueden incluir saldos y movimientos. La aplicación no añade contraseña ni cifrado a estos archivos. Elige un destino privado y revisa el contenido antes de compartirlo.</p>
+    <p>En iPhone y iPad, la aplicación crea un archivo temporal y trata de eliminarlo al cerrar la hoja de compartir. En Mac, eliges dónde guardar la exportación.</p>
+    <p>En iPhone, iPad y Mac, puedes seleccionar un CSV para actualizar valoraciones o una copia JSON compatible para restaurar tus registros. <strong>Al confirmar la restauración, los datos de la copia sustituyen a los actuales.</strong> Guarda antes una copia del dispositivo de destino si quieres conservarlos.</p>
+    <p>Finanzas Premium no ofrece un servicio propio de sincronización en la nube. Las copias del sistema pueden incluir datos de la aplicación. Si utilizas un servicio en la nube o compartes archivos con otra aplicación, su tratamiento depende de ese servicio y de tus ajustes.</p>
   </section>
-  <section>
-    <h2>Copias, exportaciones y servicios externos</h2>
-    <p>Finanzas Premium no ofrece un servicio propio de sincronización en la nube. Cuando exportas un informe o una copia de seguridad, el archivo puede contener datos financieros sin cifrar. Elige un destino privado.</p>
-    <p>Si usas un proveedor de archivos en la nube, compartes un informe o tienes activadas copias del sistema, el tratamiento de esos archivos depende del servicio y de tus ajustes. Al abrir un enlace externo, el navegador se conecta al sitio de destino, que puede recibir datos técnicos como tu dirección IP.</p>
-  </section>
-  <section>
+  <section id="borrado">
     <h2>Cuánto tiempo se guardan los datos y cómo borrarlos</h2>
-    <p>Los registros permanecen en el almacenamiento local hasta que los eliminas o borras los datos de la aplicación. Puedes corregir o eliminar registros desde la aplicación. En Android 1.2, abre <strong>Datos y ajustes</strong> y selecciona <strong>Borrar todos los datos de esta aplicación</strong> para eliminar el conjunto de registros.</p>
-    <p>El borrado local no elimina las copias exportadas, las imágenes originales ni las copias de seguridad externas. Gestiona cada una desde el dispositivo o servicio donde se guardó. El desarrollador no puede recuperar tus registros locales.</p>
+    <p>Los registros permanecen en el dispositivo hasta que los eliminas o sustituyes. Puedes corregirlos o borrarlos individualmente. En la versión 1.2 para iPhone, iPad y Android y en la 1.2.0 para Mac, abre <strong>Datos y ajustes</strong>, pulsa <strong>Borrar todos los datos de esta aplicación</strong> y confirma para borrar el conjunto de registros financieros.</p>
+    <p>En estas versiones de iPhone, iPad y Mac se conservan el país y la moneda. En iPhone y iPad también se mantiene la preferencia de bloqueo. Descarta por separado los lotes pendientes en <a href="#capturas">Compartidas</a>.</p>
+    <p>El borrado local no elimina las imágenes originales, las exportaciones ni las copias de seguridad externas. Elimínalas en cada ubicación o servicio donde las guardaste. El desarrollador no puede recuperar tus registros locales.</p>
   </section>
-  <section>
+  <section id="web">
+    <h2>Visitas a la web y enlaces externos</h2>
+    <p>Al abrir una página en el navegador, el sitio de destino y su proveedor de alojamiento pueden recibir datos técnicos como tu dirección IP. GitHub Pages aloja esta política y la web de Finanzas Premium. Esta página de privacidad no carga Google Analytics.</p>
+    <p>En la <a href="https://lethetimeflow-droid.github.io/finanzas-premium/">web de Finanzas Premium</a>, Google Analytics solo se activa si aceptas las cookies de análisis. Google recibe datos de navegación, dispositivo, procedencia e identificadores de cookies para medir visitas, páginas consultadas y clics hacia la App Store.</p>
+    <p>Puedes rechazar las cookies y seguir usando la web. La preferencia se guarda en el navegador durante 180 días y las cookies de análisis se configuran para durar hasta 180 días. Puedes cambiar tu elección en <strong>Configurar cookies</strong>, al pie de la web. Consulta <a href="https://policies.google.com/technologies/partner-sites?hl=es">cómo utiliza Google estos datos</a>.</p>
+  </section>
+  <section id="contacto">
     <h2>Soporte y consultas de privacidad</h2>
-    <p>Si escribes a <a href="mailto:finanzaspremium.soporte@gmail.com">finanzaspremium.soporte@gmail.com</a>, el desarrollador recibe tu dirección, el mensaje y los adjuntos que decidas enviar para atender tu consulta. Evita enviar contraseñas, extractos o capturas con datos personales. Puedes solicitar por ese mismo canal el acceso, la rectificación o la eliminación de la información que hayas enviado.</p>
-    <p>Si cambian las funciones o el tratamiento de los datos, esta página se actualizará con la fecha de la nueva revisión.</p>
+    <p>Si escribes a <a href="mailto:finanzaspremium.soporte@gmail.com">finanzaspremium.soporte@gmail.com</a>, el desarrollador recibe tu dirección, el mensaje y los adjuntos que decidas enviar para atender tu consulta. Por ese mismo canal puedes solicitar el acceso, la rectificación o la eliminación de la información que hayas enviado.</p>
+    <p>Usa datos ficticios para explicar una incidencia. Evita enviar contraseñas, copias JSON, extractos o capturas con información personal. Si cambia el tratamiento de los datos, esta página indicará la fecha de la nueva revisión.</p>
+    <p><a href="https://lethetimeflow-droid.github.io/finanzas-premium/soporte.html">Consultar el centro de ayuda de Finanzas Premium</a></p>
   </section>
 </main>
-<footer>Finanzas Premium · Política de privacidad</footer>
+<footer>Finanzas Premium · <a href="https://lethetimeflow-droid.github.io/finanzas-premium/soporte.html">Volver a soporte</a></footer>
 </body>
 </html>
